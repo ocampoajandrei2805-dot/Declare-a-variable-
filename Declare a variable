@@ -1,0 +1,13 @@
+# Main file of the Python program.
+
+student_name = "Andrei Jhon Ocampo"
+student_address = "Brgy. San Jose,Lipa City"
+student_year = "3" 
+student_course = "Computer Engineering"
+
+print("--- Student Information ---")
+print("Name: " + student_name)
+print("Address: " + student_address)
+print("Year: " + student_year)
+print("Course: " + student_course)
+print("---------------------------")
